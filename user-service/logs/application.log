@@ -1,0 +1,1967 @@
+2025-10-19 21:47:47 - INFO  - c.e.H.Homework5ApplicationTests - Starting Homework5ApplicationTests using Java 21.0.5 with PID 26529 (started by vasiliymoiseenko in /Users/vasiliymoiseenko/IdeaProjects/solvery/homework-5/user-service)
+2025-10-19 21:47:47 - DEBUG - c.e.H.Homework5ApplicationTests - Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-19 21:47:47 - INFO  - c.e.H.Homework5ApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2025-10-19 21:47:47 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-19 21:47:47 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 34 ms. Found 1 JPA repository interface.
+2025-10-19 21:47:47 - INFO  - o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-19 21:47:47 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-10-19 21:47:47 - INFO  - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@528e5e38
+2025-10-19 21:47:47 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-10-19 21:47:48 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:47:48 - INFO  - c.e.H.Homework5ApplicationTests - Started Homework5ApplicationTests in 2.091 seconds (process running for 2.573)
+2025-10-19 21:47:49 - INFO  - o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.Homework5.controller.UserControllerTest]: UserControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-10-19 21:47:49 - INFO  - o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.Homework5.Homework5Application for test class com.example.Homework5.controller.UserControllerTest
+2025-10-19 21:47:49 - INFO  - o.testcontainers.images.PullPolicy - Image pull policy will be performed by: DefaultPullPolicy()
+2025-10-19 21:47:49 - INFO  - o.t.utility.ImageNameSubstitutor - Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+2025-10-19 21:47:49 - INFO  - o.testcontainers.DockerClientFactory - Testcontainers version: 1.21.3
+2025-10-19 21:47:49 - INFO  - o.t.d.DockerClientProviderStrategy - Loaded org.testcontainers.dockerclient.UnixSocketClientProviderStrategy from ~/.testcontainers.properties, will try it first
+2025-10-19 21:47:49 - INFO  - o.t.d.DockerClientProviderStrategy - Found Docker environment with local Unix socket (unix:///var/run/docker.sock)
+2025-10-19 21:47:49 - INFO  - o.testcontainers.DockerClientFactory - Docker host IP address is localhost
+2025-10-19 21:47:49 - INFO  - o.testcontainers.DockerClientFactory - Connected to docker: 
+  Server Version: 28.0.4
+  API Version: 1.48
+  Operating System: Docker Desktop
+  Total Memory: 7837 MB
+  Labels: 
+    com.docker.desktop.address=unix:///Users/vasiliymoiseenko/Library/Containers/com.docker.docker/Data/docker-cli.sock
+2025-10-19 21:47:49 - INFO  - tc.testcontainers/ryuk:0.12.0 - Creating container for image: testcontainers/ryuk:0.12.0
+2025-10-19 21:47:49 - INFO  - o.t.utility.RegistryAuthLocator - Credential helper/store (docker-credential-desktop) does not have credentials for https://index.docker.io/v1/
+2025-10-19 21:47:49 - INFO  - tc.testcontainers/ryuk:0.12.0 - Container testcontainers/ryuk:0.12.0 is starting: 60993fafe8d194664260f11e9127b024267b48cb757b52bfdffa9ae4d99937bf
+2025-10-19 21:47:49 - INFO  - tc.testcontainers/ryuk:0.12.0 - Container testcontainers/ryuk:0.12.0 started in PT0.360931S
+2025-10-19 21:47:49 - INFO  - o.t.utility.RyukResourceReaper - Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+2025-10-19 21:47:49 - INFO  - o.testcontainers.DockerClientFactory - Checking the system...
+2025-10-19 21:47:49 - INFO  - o.testcontainers.DockerClientFactory - ✔︎ Docker server version should be at least 1.6.0
+2025-10-19 21:47:49 - INFO  - tc.postgres:15-alpine - Creating container for image: postgres:15-alpine
+2025-10-19 21:47:49 - INFO  - tc.postgres:15-alpine - Container postgres:15-alpine is starting: c00826e105a915e01a28efb06f81ad717033e2567e437b6bd91a934dd20e4580
+2025-10-19 21:47:50 - INFO  - tc.postgres:15-alpine - Container postgres:15-alpine started in PT0.950322S
+2025-10-19 21:47:50 - INFO  - tc.postgres:15-alpine - Container is started (JDBC URL: jdbc:postgresql://localhost:60011/test?loggerLevel=OFF)
+2025-10-19 21:47:50 - INFO  - tc.apache/kafka-native:3.8.1 - Creating container for image: apache/kafka-native:3.8.1
+2025-10-19 21:47:50 - INFO  - tc.apache/kafka-native:3.8.1 - Container apache/kafka-native:3.8.1 is starting: b18b9eba316f7d6415c72240ef8ae4286dbc693dbc7e53afb879d93dbb7ac44e
+2025-10-19 21:47:51 - INFO  - tc.apache/kafka-native:3.8.1 - Container apache/kafka-native:3.8.1 started in PT0.448709S
+2025-10-19 21:47:51 - INFO  - c.e.H.controller.UserControllerTest - Starting UserControllerTest using Java 21.0.5 with PID 26529 (started by vasiliymoiseenko in /Users/vasiliymoiseenko/IdeaProjects/solvery/homework-5/user-service)
+2025-10-19 21:47:51 - DEBUG - c.e.H.controller.UserControllerTest - Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-19 21:47:51 - INFO  - c.e.H.controller.UserControllerTest - No active profile set, falling back to 1 default profile: "default"
+2025-10-19 21:47:51 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-19 21:47:51 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 4 ms. Found 1 JPA repository interface.
+2025-10-19 21:47:51 - INFO  - o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-19 21:47:51 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2025-10-19 21:47:51 - INFO  - com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@26db7540
+2025-10-19 21:47:51 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2025-10-19 21:47:51 - DEBUG - org.hibernate.SQL - 
+    set client_min_messages = WARNING
+2025-10-19 21:47:51 - DEBUG - org.hibernate.SQL - 
+    drop table if exists users cascade
+2025-10-19 21:47:51 - DEBUG - org.hibernate.SQL - 
+    create table users (
+        age integer not null,
+        id integer generated by default as identity,
+        created_at timestamp(6) not null,
+        email varchar(255) not null,
+        name varchar(255) not null,
+        primary key (id)
+    )
+2025-10-19 21:47:51 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:47:51 - INFO  - o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2025-10-19 21:47:51 - INFO  - o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2025-10-19 21:47:51 - INFO  - o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2025-10-19 21:47:51 - INFO  - c.e.H.controller.UserControllerTest - Started UserControllerTest in 0.312 seconds (process running for 5.28)
+2025-10-19 21:47:51 - INFO  - c.e.H.controller.UserController - GET all users
+2025-10-19 21:47:51 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:47:51 - INFO  - c.e.H.controller.UserController - PUT /api/users/1
+2025-10-19 21:47:51 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:47:51 - DEBUG - org.hibernate.SQL - 
+    update
+        users 
+    set
+        age=?,
+        created_at=?,
+        email=?,
+        name=? 
+    where
+        id=?
+2025-10-19 21:47:51 - INFO  - c.e.H.controller.UserController - Get /api/users/1
+2025-10-19 21:47:51 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:47:51 - INFO  - c.e.H.controller.UserController - Get /api/users/1
+2025-10-19 21:47:51 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:47:51 - ERROR - c.e.H.controller.UserController - Error getting the user by id /api/users/1
+2025-10-19 21:47:51 - INFO  - c.e.H.controller.UserController - DELETE all users
+2025-10-19 21:47:51 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:47:51 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:47:51 - DEBUG - org.hibernate.SQL - 
+    delete 
+    from
+        users 
+    where
+        id=?
+2025-10-19 21:47:51 - INFO  - o.a.k.c.producer.ProducerConfig - ProducerConfig values: 
+	acks = -1
+	auto.include.jmx.reporter = true
+	batch.size = 16384
+	bootstrap.servers = [localhost:60013]
+	buffer.memory = 33554432
+	client.dns.lookup = use_all_dns_ips
+	client.id = Homework5-producer-1
+	compression.gzip.level = -1
+	compression.lz4.level = 9
+	compression.type = none
+	compression.zstd.level = 3
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = true
+	enable.metrics.push = true
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 0
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metadata.recovery.strategy = none
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.adaptive.partitioning.enable = true
+	partitioner.availability.timeout.ms = 0
+	partitioner.class = null
+	partitioner.ignore.keys = false
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.StringSerializer
+
+2025-10-19 21:47:51 - INFO  - o.a.k.c.t.i.KafkaMetricsCollector - initializing Kafka metrics collector
+2025-10-19 21:47:52 - INFO  - o.a.k.clients.producer.KafkaProducer - [Producer clientId=Homework5-producer-1] Instantiated an idempotent producer.
+2025-10-19 21:47:52 - INFO  - o.a.kafka.common.utils.AppInfoParser - Kafka version: 3.9.1
+2025-10-19 21:47:52 - INFO  - o.a.kafka.common.utils.AppInfoParser - Kafka commitId: f745dfdcee2b9851
+2025-10-19 21:47:52 - INFO  - o.a.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1760892472052
+2025-10-19 21:47:52 - WARN  - o.apache.kafka.clients.NetworkClient - [Producer clientId=Homework5-producer-1] The metadata response from the cluster reported a recoverable issue with correlation id 2 : {t.user.delete=UNKNOWN_TOPIC_OR_PARTITION}
+2025-10-19 21:47:52 - INFO  - org.apache.kafka.clients.Metadata - [Producer clientId=Homework5-producer-1] Cluster ID: 4L6g3nShT-eMCtK--X86sw
+2025-10-19 21:47:52 - INFO  - o.a.k.c.p.i.TransactionManager - [Producer clientId=Homework5-producer-1] ProducerId set to 0 with epoch 0
+2025-10-19 21:47:52 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:47:52 - INFO  - c.e.H.controller.UserController - Get /api/users/1
+2025-10-19 21:47:52 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:47:52 - INFO  - o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.Homework5.service.UserProducerServiceTest]: UserProducerServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-10-19 21:47:52 - INFO  - o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.Homework5.Homework5Application for test class com.example.Homework5.service.UserProducerServiceTest
+2025-10-19 21:47:52 - INFO  - c.e.H.s.UserProducerServiceTest - Starting UserProducerServiceTest using Java 21.0.5 with PID 26529 (started by vasiliymoiseenko in /Users/vasiliymoiseenko/IdeaProjects/solvery/homework-5/user-service)
+2025-10-19 21:47:52 - DEBUG - c.e.H.s.UserProducerServiceTest - Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-19 21:47:52 - INFO  - c.e.H.s.UserProducerServiceTest - No active profile set, falling back to 1 default profile: "default"
+2025-10-19 21:47:52 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-19 21:47:52 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 2 ms. Found 1 JPA repository interface.
+2025-10-19 21:47:52 - INFO  - o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-19 21:47:52 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Starting...
+2025-10-19 21:47:52 - INFO  - com.zaxxer.hikari.pool.HikariPool - HikariPool-3 - Added connection org.postgresql.jdbc.PgConnection@77961693
+2025-10-19 21:47:52 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Start completed.
+2025-10-19 21:47:52 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:47:53 - INFO  - c.e.H.s.UserProducerServiceTest - Started UserProducerServiceTest in 0.673 seconds (process running for 6.748)
+2025-10-19 21:47:53 - INFO  - o.a.k.c.producer.ProducerConfig - ProducerConfig values: 
+	acks = -1
+	auto.include.jmx.reporter = true
+	batch.size = 16384
+	bootstrap.servers = [localhost:9092]
+	buffer.memory = 33554432
+	client.dns.lookup = use_all_dns_ips
+	client.id = Homework5-producer-1
+	compression.gzip.level = -1
+	compression.lz4.level = 9
+	compression.type = none
+	compression.zstd.level = 3
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = true
+	enable.metrics.push = true
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 0
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metadata.recovery.strategy = none
+	metric.reporters = []
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.adaptive.partitioning.enable = true
+	partitioner.availability.timeout.ms = 0
+	partitioner.class = null
+	partitioner.ignore.keys = false
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = null
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = null
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.StringSerializer
+
+2025-10-19 21:47:53 - INFO  - o.a.k.c.t.i.KafkaMetricsCollector - initializing Kafka metrics collector
+2025-10-19 21:47:53 - INFO  - o.a.k.clients.producer.KafkaProducer - [Producer clientId=Homework5-producer-1] Instantiated an idempotent producer.
+2025-10-19 21:47:53 - INFO  - o.a.kafka.common.utils.AppInfoParser - The mbean of App info: [kafka.producer], id: [Homework5-producer-1] already exists, so skipping a new mbean creation.
+2025-10-19 21:47:53 - WARN  - o.apache.kafka.clients.NetworkClient - [Producer clientId=Homework5-producer-1] The metadata response from the cluster reported a recoverable issue with correlation id 2 : {t.user.delete=UNKNOWN_TOPIC_OR_PARTITION}
+2025-10-19 21:47:53 - INFO  - org.apache.kafka.clients.Metadata - [Producer clientId=Homework5-producer-1] Cluster ID: Some(MkU3OEVBNTcwNTJENDM2Qk)
+2025-10-19 21:47:53 - INFO  - o.a.k.c.p.i.TransactionManager - [Producer clientId=Homework5-producer-1] ProducerId set to 1 with epoch 0
+2025-10-19 21:48:13 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:48:13 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-10-19 21:48:13 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-10-19 21:48:13 - INFO  - o.a.k.clients.producer.KafkaProducer - [Producer clientId=Homework5-producer-1] Closing the Kafka producer with timeoutMillis = 30000 ms.
+2025-10-19 21:48:13 - INFO  - o.a.kafka.common.metrics.Metrics - Metrics scheduler closed
+2025-10-19 21:48:13 - INFO  - o.a.kafka.common.metrics.Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2025-10-19 21:48:13 - INFO  - o.a.kafka.common.metrics.Metrics - Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2025-10-19 21:48:13 - INFO  - o.a.kafka.common.metrics.Metrics - Metrics reporters closed
+2025-10-19 21:48:13 - INFO  - o.a.kafka.common.utils.AppInfoParser - App info kafka.producer for Homework5-producer-1 unregistered
+2025-10-19 21:48:13 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:48:13 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2025-10-19 21:48:13 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
+2025-10-19 21:48:13 - INFO  - o.a.k.clients.producer.KafkaProducer - [Producer clientId=Homework5-producer-1] Closing the Kafka producer with timeoutMillis = 30000 ms.
+2025-10-19 21:48:13 - INFO  - o.a.kafka.common.metrics.Metrics - Metrics scheduler closed
+2025-10-19 21:48:13 - INFO  - o.a.kafka.common.metrics.Metrics - Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2025-10-19 21:48:13 - INFO  - o.a.kafka.common.metrics.Metrics - Closing reporter org.apache.kafka.common.telemetry.internals.ClientTelemetryReporter
+2025-10-19 21:48:13 - INFO  - o.a.kafka.common.metrics.Metrics - Metrics reporters closed
+2025-10-19 21:48:13 - INFO  - o.a.kafka.common.utils.AppInfoParser - App info kafka.producer for Homework5-producer-1 unregistered
+2025-10-19 21:48:13 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:48:13 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Shutdown initiated...
+2025-10-19 21:48:13 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Shutdown completed.
+2025-10-19 21:21:41 - INFO  - c.e.u.controller.UserControllerTest - Starting UserControllerTest using Java 21.0.7 with PID 19432 (started by bodun in W:\Aston\Homework5\user-service)
+2025-10-19 21:21:41 - DEBUG - c.e.u.controller.UserControllerTest - Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-19 21:21:41 - INFO  - c.e.u.controller.UserControllerTest - No active profile set, falling back to 1 default profile: "default"
+2025-10-19 21:21:42 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-19 21:21:42 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 70 ms. Found 1 JPA repository interface.
+2025-10-19 21:21:45 - INFO  - o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-19 21:21:45 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-10-19 21:21:45 - INFO  - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@636a9fa4
+2025-10-19 21:21:45 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-10-19 21:21:47 - DEBUG - org.hibernate.SQL - 
+    set client_min_messages = WARNING
+2025-10-19 21:21:47 - DEBUG - org.hibernate.SQL - 
+    drop table if exists users cascade
+2025-10-19 21:21:47 - DEBUG - org.hibernate.SQL - 
+    create table users (
+        age integer not null,
+        id integer generated by default as identity,
+        created_at timestamp(6) not null,
+        email varchar(255) not null,
+        name varchar(255) not null,
+        primary key (id)
+    )
+2025-10-19 21:21:47 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:21:48 - INFO  - o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2025-10-19 21:21:48 - INFO  - o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2025-10-19 21:21:48 - INFO  - o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms
+2025-10-19 21:21:48 - INFO  - c.e.u.controller.UserControllerTest - Started UserControllerTest in 7.303 seconds (process running for 14.868)
+2025-10-19 21:21:49 - DEBUG - org.hibernate.SQL - 
+    insert 
+    into
+        users
+        (age, created_at, email, name) 
+    values
+        (?, ?, ?, ?)
+2025-10-19 21:21:49 - INFO  - c.e.u.controller.UserController - GET all users
+2025-10-19 21:21:49 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:21:49 - INFO  - c.e.u.controller.UserController - PUT /api/users/1
+2025-10-19 21:21:49 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:21:49 - DEBUG - org.hibernate.SQL - 
+    update
+        users 
+    set
+        age=?,
+        created_at=?,
+        email=?,
+        name=? 
+    where
+        id=?
+2025-10-19 21:21:49 - INFO  - c.e.u.controller.UserController - Get /api/users/1
+2025-10-19 21:21:49 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:21:49 - INFO  - c.e.u.controller.UserController - Get /api/users/1
+2025-10-19 21:21:49 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:21:49 - ERROR - c.e.u.controller.UserController - Error getting the user by id /api/users/1
+2025-10-19 21:21:49 - INFO  - c.e.u.controller.UserController - DELETE all users
+2025-10-19 21:21:49 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:21:49 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:21:49 - DEBUG - org.hibernate.SQL - 
+    delete 
+    from
+        users 
+    where
+        id=?
+2025-10-19 21:21:49 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:21:49 - INFO  - c.e.u.controller.UserController - Get /api/users/1
+2025-10-19 21:21:49 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:21:49 - INFO  - o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.userService.UserServiceApplicationTests]: UserServiceApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-10-19 21:21:49 - INFO  - o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.userService.UserServiceApplication for test class com.example.userService.UserServiceApplicationTests
+2025-10-19 21:21:49 - INFO  - c.e.u.UserServiceApplicationTests - Starting UserServiceApplicationTests using Java 21.0.7 with PID 19432 (started by bodun in W:\Aston\Homework5\user-service)
+2025-10-19 21:21:49 - DEBUG - c.e.u.UserServiceApplicationTests - Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-19 21:21:49 - INFO  - c.e.u.UserServiceApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2025-10-19 21:21:49 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-19 21:21:49 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 7 ms. Found 1 JPA repository interface.
+2025-10-19 21:21:49 - INFO  - o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-19 21:21:49 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2025-10-19 21:21:49 - INFO  - com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@780daab5
+2025-10-19 21:21:49 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2025-10-19 21:21:49 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:21:50 - INFO  - c.e.u.UserServiceApplicationTests - Started UserServiceApplicationTests in 0.571 seconds (process running for 16.346)
+2025-10-19 21:21:50 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:21:50 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-10-19 21:21:50 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-10-19 21:21:50 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:21:50 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2025-10-19 21:21:50 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
+2025-10-19 21:30:52 - INFO  - c.e.u.controller.UserControllerTest - Starting UserControllerTest using Java 21.0.7 with PID 12568 (started by bodun in W:\Aston\Homework5\user-service)
+2025-10-19 21:30:52 - DEBUG - c.e.u.controller.UserControllerTest - Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-19 21:30:52 - INFO  - c.e.u.controller.UserControllerTest - No active profile set, falling back to 1 default profile: "default"
+2025-10-19 21:30:52 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-19 21:30:52 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 43 ms. Found 1 JPA repository interface.
+2025-10-19 21:30:54 - INFO  - o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-19 21:30:54 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-10-19 21:30:54 - INFO  - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@c247b02
+2025-10-19 21:30:54 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-10-19 21:30:55 - DEBUG - org.hibernate.SQL - 
+    set client_min_messages = WARNING
+2025-10-19 21:30:55 - DEBUG - org.hibernate.SQL - 
+    drop table if exists users cascade
+2025-10-19 21:30:55 - DEBUG - org.hibernate.SQL - 
+    create table users (
+        age integer not null,
+        id integer generated by default as identity,
+        created_at timestamp(6) not null,
+        email varchar(255) not null,
+        name varchar(255) not null,
+        primary key (id)
+    )
+2025-10-19 21:30:55 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:30:56 - INFO  - o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2025-10-19 21:30:56 - INFO  - o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2025-10-19 21:30:56 - INFO  - o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms
+2025-10-19 21:30:56 - INFO  - c.e.u.controller.UserControllerTest - Started UserControllerTest in 4.307 seconds (process running for 9.132)
+2025-10-19 21:30:56 - DEBUG - org.hibernate.SQL - 
+    insert 
+    into
+        users
+        (age, created_at, email, name) 
+    values
+        (?, ?, ?, ?)
+2025-10-19 21:30:56 - INFO  - c.e.u.controller.UserController - GET all users
+2025-10-19 21:30:56 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:30:56 - INFO  - c.e.u.controller.UserController - PUT /api/users/1
+2025-10-19 21:30:56 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:30:56 - DEBUG - org.hibernate.SQL - 
+    update
+        users 
+    set
+        age=?,
+        created_at=?,
+        email=?,
+        name=? 
+    where
+        id=?
+2025-10-19 21:30:56 - INFO  - c.e.u.controller.UserController - Get /api/users/1
+2025-10-19 21:30:56 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:30:56 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:30:56 - INFO  - c.e.u.controller.UserController - Get /api/users/1
+2025-10-19 21:30:56 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:30:56 - ERROR - c.e.u.controller.UserController - Error getting the user by id /api/users/1
+2025-10-19 21:30:56 - INFO  - c.e.u.controller.UserController - DELETE all users
+2025-10-19 21:30:56 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:30:56 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:30:56 - DEBUG - org.hibernate.SQL - 
+    delete 
+    from
+        users 
+    where
+        id=?
+2025-10-19 21:30:56 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:30:56 - INFO  - c.e.u.controller.UserController - Get /api/users/1
+2025-10-19 21:30:56 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:30:56 - INFO  - o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.userService.UserServiceApplicationTests]: UserServiceApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-10-19 21:30:56 - INFO  - o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.userService.UserServiceApplication for test class com.example.userService.UserServiceApplicationTests
+2025-10-19 21:30:56 - INFO  - c.e.u.UserServiceApplicationTests - Starting UserServiceApplicationTests using Java 21.0.7 with PID 12568 (started by bodun in W:\Aston\Homework5\user-service)
+2025-10-19 21:30:56 - DEBUG - c.e.u.UserServiceApplicationTests - Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-19 21:30:56 - INFO  - c.e.u.UserServiceApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2025-10-19 21:30:57 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-19 21:30:57 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 8 ms. Found 1 JPA repository interface.
+2025-10-19 21:30:57 - INFO  - o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-19 21:30:57 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2025-10-19 21:30:57 - INFO  - com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@47fde444
+2025-10-19 21:30:57 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2025-10-19 21:30:57 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:30:57 - INFO  - c.e.u.UserServiceApplicationTests - Started UserServiceApplicationTests in 0.573 seconds (process running for 10.232)
+2025-10-19 21:30:57 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:30:57 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-10-19 21:30:57 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-10-19 21:30:57 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:30:57 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2025-10-19 21:30:57 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
+2025-10-19 21:31:37 - INFO  - c.e.u.controller.UserControllerTest - Starting UserControllerTest using Java 21.0.7 with PID 16992 (started by bodun in W:\Aston\Homework5\user-service)
+2025-10-19 21:31:37 - DEBUG - c.e.u.controller.UserControllerTest - Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-19 21:31:37 - INFO  - c.e.u.controller.UserControllerTest - No active profile set, falling back to 1 default profile: "default"
+2025-10-19 21:31:38 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-19 21:31:38 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 64 ms. Found 1 JPA repository interface.
+2025-10-19 21:31:40 - INFO  - o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-19 21:31:40 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-10-19 21:31:41 - INFO  - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@e81cb8a
+2025-10-19 21:31:41 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-10-19 21:31:42 - DEBUG - org.hibernate.SQL - 
+    set client_min_messages = WARNING
+2025-10-19 21:31:42 - DEBUG - org.hibernate.SQL - 
+    drop table if exists users cascade
+2025-10-19 21:31:42 - DEBUG - org.hibernate.SQL - 
+    create table users (
+        age integer not null,
+        id integer generated by default as identity,
+        created_at timestamp(6) not null,
+        email varchar(255) not null,
+        name varchar(255) not null,
+        primary key (id)
+    )
+2025-10-19 21:31:42 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:31:44 - INFO  - o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2025-10-19 21:31:44 - INFO  - o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2025-10-19 21:31:44 - INFO  - o.s.t.w.s.TestDispatcherServlet - Completed initialization in 2 ms
+2025-10-19 21:31:44 - INFO  - c.e.u.controller.UserControllerTest - Started UserControllerTest in 6.936 seconds (process running for 13.893)
+2025-10-19 21:31:44 - DEBUG - org.hibernate.SQL - 
+    insert 
+    into
+        users
+        (age, created_at, email, name) 
+    values
+        (?, ?, ?, ?)
+2025-10-19 21:31:44 - INFO  - c.e.u.controller.UserController - GET all users
+2025-10-19 21:31:44 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:31:44 - INFO  - c.e.u.controller.UserController - PUT /api/users/1
+2025-10-19 21:31:44 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:31:44 - DEBUG - org.hibernate.SQL - 
+    update
+        users 
+    set
+        age=?,
+        created_at=?,
+        email=?,
+        name=? 
+    where
+        id=?
+2025-10-19 21:31:44 - INFO  - c.e.u.controller.UserController - Get /api/users/1
+2025-10-19 21:31:44 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:31:44 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:31:44 - INFO  - c.e.u.controller.UserController - Get /api/users/1
+2025-10-19 21:31:44 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:31:44 - ERROR - c.e.u.controller.UserController - Error getting the user by id /api/users/1
+2025-10-19 21:31:44 - INFO  - c.e.u.controller.UserController - DELETE all users
+2025-10-19 21:31:44 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:31:45 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:31:45 - DEBUG - org.hibernate.SQL - 
+    delete 
+    from
+        users 
+    where
+        id=?
+2025-10-19 21:31:45 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:31:45 - INFO  - c.e.u.controller.UserController - Get /api/users/1
+2025-10-19 21:31:45 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:31:45 - INFO  - o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.userService.UserServiceApplicationTests]: UserServiceApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-10-19 21:31:45 - INFO  - o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.userService.UserServiceApplication for test class com.example.userService.UserServiceApplicationTests
+2025-10-19 21:31:45 - INFO  - c.e.u.UserServiceApplicationTests - Starting UserServiceApplicationTests using Java 21.0.7 with PID 16992 (started by bodun in W:\Aston\Homework5\user-service)
+2025-10-19 21:31:45 - DEBUG - c.e.u.UserServiceApplicationTests - Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-19 21:31:45 - INFO  - c.e.u.UserServiceApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2025-10-19 21:31:45 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-19 21:31:45 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 6 ms. Found 1 JPA repository interface.
+2025-10-19 21:31:45 - INFO  - o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-19 21:31:45 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2025-10-19 21:31:45 - INFO  - com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@257c6a98
+2025-10-19 21:31:45 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2025-10-19 21:31:45 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:31:45 - INFO  - c.e.u.UserServiceApplicationTests - Started UserServiceApplicationTests in 0.674 seconds (process running for 15.499)
+2025-10-19 21:31:45 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:31:45 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-10-19 21:31:45 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-10-19 21:31:45 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:31:45 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2025-10-19 21:31:45 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
+2025-10-19 21:32:10 - INFO  - c.e.u.controller.UserControllerTest - Starting UserControllerTest using Java 21.0.7 with PID 11576 (started by bodun in W:\Aston\Homework5\user-service)
+2025-10-19 21:32:10 - DEBUG - c.e.u.controller.UserControllerTest - Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-19 21:32:10 - INFO  - c.e.u.controller.UserControllerTest - No active profile set, falling back to 1 default profile: "default"
+2025-10-19 21:32:11 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-19 21:32:11 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 67 ms. Found 1 JPA repository interface.
+2025-10-19 21:32:12 - INFO  - o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-19 21:32:12 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-10-19 21:32:12 - INFO  - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@396ec737
+2025-10-19 21:32:12 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-10-19 21:32:13 - DEBUG - org.hibernate.SQL - 
+    set client_min_messages = WARNING
+2025-10-19 21:32:13 - DEBUG - org.hibernate.SQL - 
+    drop table if exists users cascade
+2025-10-19 21:32:13 - DEBUG - org.hibernate.SQL - 
+    create table users (
+        age integer not null,
+        id integer generated by default as identity,
+        created_at timestamp(6) not null,
+        email varchar(255) not null,
+        name varchar(255) not null,
+        primary key (id)
+    )
+2025-10-19 21:32:13 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:32:14 - INFO  - o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2025-10-19 21:32:14 - INFO  - o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2025-10-19 21:32:14 - INFO  - o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms
+2025-10-19 21:32:14 - INFO  - c.e.u.controller.UserControllerTest - Started UserControllerTest in 4.88 seconds (process running for 10.583)
+2025-10-19 21:32:15 - INFO  - c.e.u.controller.UserController - PUT /api/users/1
+2025-10-19 21:32:15 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:32:15 - DEBUG - org.hibernate.SQL - 
+    update
+        users 
+    set
+        age=?,
+        created_at=?,
+        email=?,
+        name=? 
+    where
+        id=?
+2025-10-19 21:32:24 - INFO  - c.e.u.controller.UserController - Get /api/users/1
+2025-10-19 21:32:24 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:33:01 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:33:17 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:33:17 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-10-19 21:33:17 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-10-19 21:33:25 - INFO  - c.e.u.controller.UserControllerTest - Starting UserControllerTest using Java 21.0.7 with PID 12056 (started by bodun in W:\Aston\Homework5\user-service)
+2025-10-19 21:33:25 - DEBUG - c.e.u.controller.UserControllerTest - Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-19 21:33:25 - INFO  - c.e.u.controller.UserControllerTest - No active profile set, falling back to 1 default profile: "default"
+2025-10-19 21:33:25 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-19 21:33:25 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 47 ms. Found 1 JPA repository interface.
+2025-10-19 21:33:27 - INFO  - o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-19 21:33:27 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-10-19 21:33:27 - INFO  - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@45302e66
+2025-10-19 21:33:27 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-10-19 21:33:28 - DEBUG - org.hibernate.SQL - 
+    set client_min_messages = WARNING
+2025-10-19 21:33:28 - DEBUG - org.hibernate.SQL - 
+    drop table if exists users cascade
+2025-10-19 21:33:28 - DEBUG - org.hibernate.SQL - 
+    create table users (
+        age integer not null,
+        id integer generated by default as identity,
+        created_at timestamp(6) not null,
+        email varchar(255) not null,
+        name varchar(255) not null,
+        primary key (id)
+    )
+2025-10-19 21:33:28 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:33:29 - INFO  - o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2025-10-19 21:33:29 - INFO  - o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2025-10-19 21:33:29 - INFO  - o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms
+2025-10-19 21:33:29 - INFO  - c.e.u.controller.UserControllerTest - Started UserControllerTest in 4.313 seconds (process running for 9.264)
+2025-10-19 21:33:29 - INFO  - c.e.u.controller.UserController - PUT /api/users/1
+2025-10-19 21:33:29 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:33:29 - DEBUG - org.hibernate.SQL - 
+    update
+        users 
+    set
+        age=?,
+        created_at=?,
+        email=?,
+        name=? 
+    where
+        id=?
+2025-10-19 21:33:29 - INFO  - c.e.u.controller.UserController - Get /api/users/1
+2025-10-19 21:33:29 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:33:29 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:33:29 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:33:29 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-10-19 21:33:29 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-10-19 21:36:41 - INFO  - c.e.u.controller.UserControllerTest - Starting UserControllerTest using Java 21.0.7 with PID 12824 (started by bodun in W:\Aston\Homework5\user-service)
+2025-10-19 21:36:41 - DEBUG - c.e.u.controller.UserControllerTest - Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-19 21:36:41 - INFO  - c.e.u.controller.UserControllerTest - No active profile set, falling back to 1 default profile: "default"
+2025-10-19 21:36:42 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-19 21:36:42 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 43 ms. Found 1 JPA repository interface.
+2025-10-19 21:36:43 - INFO  - o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-19 21:36:43 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-10-19 21:36:43 - INFO  - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@1e489957
+2025-10-19 21:36:43 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-10-19 21:36:44 - DEBUG - org.hibernate.SQL - 
+    set client_min_messages = WARNING
+2025-10-19 21:36:44 - DEBUG - org.hibernate.SQL - 
+    drop table if exists users cascade
+2025-10-19 21:36:44 - DEBUG - org.hibernate.SQL - 
+    create table users (
+        age integer not null,
+        id integer generated by default as identity,
+        created_at timestamp(6) not null,
+        email varchar(255) not null,
+        name varchar(255) not null,
+        primary key (id)
+    )
+2025-10-19 21:36:44 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:36:45 - INFO  - o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2025-10-19 21:36:45 - INFO  - o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2025-10-19 21:36:45 - INFO  - o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms
+2025-10-19 21:36:45 - INFO  - c.e.u.controller.UserControllerTest - Started UserControllerTest in 4.202 seconds (process running for 8.993)
+2025-10-19 21:36:45 - INFO  - c.e.u.controller.UserController - DELETE /api/users/1
+2025-10-19 21:36:45 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:36:45 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:36:45 - DEBUG - org.hibernate.SQL - 
+    delete 
+    from
+        users 
+    where
+        id=?
+2025-10-19 21:36:45 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:36:45 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:36:45 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-10-19 21:36:45 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-10-19 21:37:05 - INFO  - c.e.u.controller.UserControllerTest - Starting UserControllerTest using Java 21.0.7 with PID 11808 (started by bodun in W:\Aston\Homework5\user-service)
+2025-10-19 21:37:05 - DEBUG - c.e.u.controller.UserControllerTest - Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-19 21:37:05 - INFO  - c.e.u.controller.UserControllerTest - No active profile set, falling back to 1 default profile: "default"
+2025-10-19 21:37:06 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-19 21:37:06 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 43 ms. Found 1 JPA repository interface.
+2025-10-19 21:37:07 - INFO  - o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-19 21:37:07 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-10-19 21:37:07 - INFO  - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@47e70f54
+2025-10-19 21:37:07 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-10-19 21:37:08 - DEBUG - org.hibernate.SQL - 
+    set client_min_messages = WARNING
+2025-10-19 21:37:08 - DEBUG - org.hibernate.SQL - 
+    drop table if exists users cascade
+2025-10-19 21:37:08 - DEBUG - org.hibernate.SQL - 
+    create table users (
+        age integer not null,
+        id integer generated by default as identity,
+        created_at timestamp(6) not null,
+        email varchar(255) not null,
+        name varchar(255) not null,
+        primary key (id)
+    )
+2025-10-19 21:37:08 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:37:09 - INFO  - o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2025-10-19 21:37:09 - INFO  - o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2025-10-19 21:37:09 - INFO  - o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms
+2025-10-19 21:37:09 - INFO  - c.e.u.controller.UserControllerTest - Started UserControllerTest in 4.023 seconds (process running for 8.755)
+2025-10-19 21:37:09 - INFO  - c.e.u.controller.UserController - DELETE /api/users/1
+2025-10-19 21:37:09 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:37:09 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:37:09 - DEBUG - org.hibernate.SQL - 
+    delete 
+    from
+        users 
+    where
+        id=?
+2025-10-19 21:37:09 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:37:09 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:37:09 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-10-19 21:37:09 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-10-19 21:38:44 - INFO  - c.e.u.controller.UserControllerTest - Starting UserControllerTest using Java 21.0.7 with PID 21092 (started by bodun in W:\Aston\Homework5\user-service)
+2025-10-19 21:38:44 - DEBUG - c.e.u.controller.UserControllerTest - Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-19 21:38:44 - INFO  - c.e.u.controller.UserControllerTest - No active profile set, falling back to 1 default profile: "default"
+2025-10-19 21:38:44 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-19 21:38:44 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 56 ms. Found 1 JPA repository interface.
+2025-10-19 21:38:46 - INFO  - o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-19 21:38:46 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-10-19 21:38:46 - INFO  - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@1e489957
+2025-10-19 21:38:46 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-10-19 21:38:47 - DEBUG - org.hibernate.SQL - 
+    set client_min_messages = WARNING
+2025-10-19 21:38:47 - DEBUG - org.hibernate.SQL - 
+    drop table if exists users cascade
+2025-10-19 21:38:47 - DEBUG - org.hibernate.SQL - 
+    create table users (
+        age integer not null,
+        id integer generated by default as identity,
+        created_at timestamp(6) not null,
+        email varchar(255) not null,
+        name varchar(255) not null,
+        primary key (id)
+    )
+2025-10-19 21:38:47 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:38:48 - INFO  - o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2025-10-19 21:38:48 - INFO  - o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2025-10-19 21:38:48 - INFO  - o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms
+2025-10-19 21:38:48 - INFO  - c.e.u.controller.UserControllerTest - Started UserControllerTest in 4.344 seconds (process running for 9.133)
+2025-10-19 21:38:48 - INFO  - c.e.u.controller.UserController - DELETE /api/users/1
+2025-10-19 21:38:48 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:38:48 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:38:48 - DEBUG - org.hibernate.SQL - 
+    delete 
+    from
+        users 
+    where
+        id=?
+2025-10-19 21:38:48 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:38:48 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:38:48 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-10-19 21:38:48 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-10-19 21:38:57 - INFO  - c.e.u.controller.UserControllerTest - Starting UserControllerTest using Java 21.0.7 with PID 21336 (started by bodun in W:\Aston\Homework5\user-service)
+2025-10-19 21:38:57 - DEBUG - c.e.u.controller.UserControllerTest - Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-19 21:38:57 - INFO  - c.e.u.controller.UserControllerTest - No active profile set, falling back to 1 default profile: "default"
+2025-10-19 21:38:58 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-19 21:38:58 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 44 ms. Found 1 JPA repository interface.
+2025-10-19 21:38:59 - INFO  - o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-19 21:38:59 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-10-19 21:38:59 - INFO  - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@322f84fd
+2025-10-19 21:38:59 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-10-19 21:39:00 - DEBUG - org.hibernate.SQL - 
+    set client_min_messages = WARNING
+2025-10-19 21:39:00 - DEBUG - org.hibernate.SQL - 
+    drop table if exists users cascade
+2025-10-19 21:39:00 - DEBUG - org.hibernate.SQL - 
+    create table users (
+        age integer not null,
+        id integer generated by default as identity,
+        created_at timestamp(6) not null,
+        email varchar(255) not null,
+        name varchar(255) not null,
+        primary key (id)
+    )
+2025-10-19 21:39:00 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:39:01 - INFO  - o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2025-10-19 21:39:01 - INFO  - o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2025-10-19 21:39:01 - INFO  - o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms
+2025-10-19 21:39:01 - INFO  - c.e.u.controller.UserControllerTest - Started UserControllerTest in 4.28 seconds (process running for 9.287)
+2025-10-19 21:39:01 - INFO  - c.e.u.controller.UserController - DELETE all users
+2025-10-19 21:39:01 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:39:01 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:39:01 - DEBUG - org.hibernate.SQL - 
+    delete 
+    from
+        users 
+    where
+        id=?
+2025-10-19 21:39:01 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:39:01 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:39:01 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-10-19 21:39:01 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-10-19 21:39:17 - INFO  - c.e.u.controller.UserControllerTest - Starting UserControllerTest using Java 21.0.7 with PID 10156 (started by bodun in W:\Aston\Homework5\user-service)
+2025-10-19 21:39:17 - DEBUG - c.e.u.controller.UserControllerTest - Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-19 21:39:17 - INFO  - c.e.u.controller.UserControllerTest - No active profile set, falling back to 1 default profile: "default"
+2025-10-19 21:39:18 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-19 21:39:18 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 70 ms. Found 1 JPA repository interface.
+2025-10-19 21:39:20 - INFO  - o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-19 21:39:20 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-10-19 21:39:20 - INFO  - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7b3b80f7
+2025-10-19 21:39:20 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-10-19 21:39:22 - DEBUG - org.hibernate.SQL - 
+    set client_min_messages = WARNING
+2025-10-19 21:39:22 - DEBUG - org.hibernate.SQL - 
+    drop table if exists users cascade
+2025-10-19 21:39:22 - DEBUG - org.hibernate.SQL - 
+    create table users (
+        age integer not null,
+        id integer generated by default as identity,
+        created_at timestamp(6) not null,
+        email varchar(255) not null,
+        name varchar(255) not null,
+        primary key (id)
+    )
+2025-10-19 21:39:22 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:39:23 - INFO  - o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2025-10-19 21:39:23 - INFO  - o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2025-10-19 21:39:23 - INFO  - o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms
+2025-10-19 21:39:23 - INFO  - c.e.u.controller.UserControllerTest - Started UserControllerTest in 7.146 seconds (process running for 14.129)
+2025-10-19 21:39:24 - DEBUG - org.hibernate.SQL - 
+    insert 
+    into
+        users
+        (age, created_at, email, name) 
+    values
+        (?, ?, ?, ?)
+2025-10-19 21:39:24 - INFO  - c.e.u.controller.UserController - GET all users
+2025-10-19 21:39:24 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:39:24 - INFO  - c.e.u.controller.UserController - PUT /api/users/1
+2025-10-19 21:39:24 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:39:24 - DEBUG - org.hibernate.SQL - 
+    update
+        users 
+    set
+        age=?,
+        created_at=?,
+        email=?,
+        name=? 
+    where
+        id=?
+2025-10-19 21:39:24 - INFO  - c.e.u.controller.UserController - Get /api/users/1
+2025-10-19 21:39:24 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:39:24 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:39:24 - INFO  - c.e.u.controller.UserController - DELETE /api/users/1
+2025-10-19 21:39:24 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:39:24 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:39:24 - DEBUG - org.hibernate.SQL - 
+    delete 
+    from
+        users 
+    where
+        id=?
+2025-10-19 21:39:24 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:39:24 - INFO  - c.e.u.controller.UserController - Get /api/users/1
+2025-10-19 21:39:24 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:39:24 - ERROR - c.e.u.controller.UserController - Error getting the user by id /api/users/1
+2025-10-19 21:39:24 - INFO  - c.e.u.controller.UserController - DELETE all users
+2025-10-19 21:39:24 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:39:24 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:39:24 - DEBUG - org.hibernate.SQL - 
+    delete 
+    from
+        users 
+    where
+        id=?
+2025-10-19 21:39:24 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:39:24 - INFO  - c.e.u.controller.UserController - Get /api/users/1
+2025-10-19 21:39:24 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:39:24 - INFO  - o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.userService.UserServiceApplicationTests]: UserServiceApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-10-19 21:39:24 - INFO  - o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.userService.UserServiceApplication for test class com.example.userService.UserServiceApplicationTests
+2025-10-19 21:39:24 - INFO  - c.e.u.UserServiceApplicationTests - Starting UserServiceApplicationTests using Java 21.0.7 with PID 10156 (started by bodun in W:\Aston\Homework5\user-service)
+2025-10-19 21:39:24 - DEBUG - c.e.u.UserServiceApplicationTests - Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-19 21:39:24 - INFO  - c.e.u.UserServiceApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2025-10-19 21:39:25 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-19 21:39:25 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 6 ms. Found 1 JPA repository interface.
+2025-10-19 21:39:25 - INFO  - o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-19 21:39:25 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2025-10-19 21:39:25 - INFO  - com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@3e5e229e
+2025-10-19 21:39:25 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2025-10-19 21:39:25 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:39:25 - INFO  - c.e.u.UserServiceApplicationTests - Started UserServiceApplicationTests in 0.587 seconds (process running for 15.738)
+2025-10-19 21:39:25 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:39:25 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-10-19 21:39:25 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-10-19 21:39:25 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:39:25 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2025-10-19 21:39:25 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
+2025-10-19 21:40:39 - INFO  - c.e.u.controller.UserControllerTest - Starting UserControllerTest using Java 21.0.7 with PID 15288 (started by bodun in W:\Aston\Homework5\user-service)
+2025-10-19 21:40:39 - DEBUG - c.e.u.controller.UserControllerTest - Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-19 21:40:39 - INFO  - c.e.u.controller.UserControllerTest - No active profile set, falling back to 1 default profile: "default"
+2025-10-19 21:40:40 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-19 21:40:40 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 49 ms. Found 1 JPA repository interface.
+2025-10-19 21:40:41 - INFO  - o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-19 21:40:41 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-10-19 21:40:42 - INFO  - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7841c990
+2025-10-19 21:40:42 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-10-19 21:40:42 - DEBUG - org.hibernate.SQL - 
+    set client_min_messages = WARNING
+2025-10-19 21:40:42 - DEBUG - org.hibernate.SQL - 
+    drop table if exists users cascade
+2025-10-19 21:40:42 - DEBUG - org.hibernate.SQL - 
+    create table users (
+        age integer not null,
+        id integer generated by default as identity,
+        created_at timestamp(6) not null,
+        email varchar(255) not null,
+        name varchar(255) not null,
+        primary key (id)
+    )
+2025-10-19 21:40:42 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:40:43 - INFO  - o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2025-10-19 21:40:43 - INFO  - o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2025-10-19 21:40:43 - INFO  - o.s.t.w.s.TestDispatcherServlet - Completed initialization in 2 ms
+2025-10-19 21:40:43 - INFO  - c.e.u.controller.UserControllerTest - Started UserControllerTest in 4.387 seconds (process running for 9.185)
+2025-10-19 21:40:44 - INFO  - c.e.u.controller.UserController - PUT /api/users/1
+2025-10-19 21:40:44 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:40:44 - DEBUG - org.hibernate.SQL - 
+    update
+        users 
+    set
+        age=?,
+        created_at=?,
+        email=?,
+        name=? 
+    where
+        id=?
+2025-10-19 21:40:44 - INFO  - c.e.u.controller.UserController - Get /api/users/1
+2025-10-19 21:40:44 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:40:44 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:40:44 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-10-19 21:40:44 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-10-19 21:41:09 - INFO  - c.e.u.controller.UserControllerTest - Starting UserControllerTest using Java 21.0.7 with PID 20208 (started by bodun in W:\Aston\Homework5\user-service)
+2025-10-19 21:41:09 - DEBUG - c.e.u.controller.UserControllerTest - Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-19 21:41:09 - INFO  - c.e.u.controller.UserControllerTest - No active profile set, falling back to 1 default profile: "default"
+2025-10-19 21:41:10 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-19 21:41:10 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 69 ms. Found 1 JPA repository interface.
+2025-10-19 21:41:12 - INFO  - o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-19 21:41:12 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-10-19 21:41:12 - INFO  - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7b21b783
+2025-10-19 21:41:12 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-10-19 21:41:14 - DEBUG - org.hibernate.SQL - 
+    set client_min_messages = WARNING
+2025-10-19 21:41:14 - DEBUG - org.hibernate.SQL - 
+    drop table if exists users cascade
+2025-10-19 21:41:14 - DEBUG - org.hibernate.SQL - 
+    create table users (
+        age integer not null,
+        id integer generated by default as identity,
+        created_at timestamp(6) not null,
+        email varchar(255) not null,
+        name varchar(255) not null,
+        primary key (id)
+    )
+2025-10-19 21:41:14 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:41:15 - INFO  - o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2025-10-19 21:41:15 - INFO  - o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2025-10-19 21:41:15 - INFO  - o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms
+2025-10-19 21:41:15 - INFO  - c.e.u.controller.UserControllerTest - Started UserControllerTest in 7.229 seconds (process running for 13.898)
+2025-10-19 21:41:16 - DEBUG - org.hibernate.SQL - 
+    insert 
+    into
+        users
+        (age, created_at, email, name) 
+    values
+        (?, ?, ?, ?)
+2025-10-19 21:41:16 - INFO  - c.e.u.controller.UserController - GET all users
+2025-10-19 21:41:16 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:41:16 - INFO  - c.e.u.controller.UserController - PUT /api/users/1
+2025-10-19 21:41:16 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:41:16 - DEBUG - org.hibernate.SQL - 
+    update
+        users 
+    set
+        age=?,
+        created_at=?,
+        email=?,
+        name=? 
+    where
+        id=?
+2025-10-19 21:41:16 - INFO  - c.e.u.controller.UserController - Get /api/users/1
+2025-10-19 21:41:16 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:41:16 - INFO  - c.e.u.controller.UserController - DELETE /api/users/1
+2025-10-19 21:41:16 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:41:16 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:41:16 - DEBUG - org.hibernate.SQL - 
+    delete 
+    from
+        users 
+    where
+        id=?
+2025-10-19 21:41:16 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:41:16 - INFO  - c.e.u.controller.UserController - Get /api/users/1
+2025-10-19 21:41:16 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:41:16 - ERROR - c.e.u.controller.UserController - Error getting the user by id /api/users/1
+2025-10-19 21:41:16 - INFO  - c.e.u.controller.UserController - DELETE all users
+2025-10-19 21:41:16 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:41:16 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:41:16 - DEBUG - org.hibernate.SQL - 
+    delete 
+    from
+        users 
+    where
+        id=?
+2025-10-19 21:41:16 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 21:41:16 - INFO  - c.e.u.controller.UserController - Get /api/users/1
+2025-10-19 21:41:16 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 21:41:16 - INFO  - o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.userService.UserServiceApplicationTests]: UserServiceApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-10-19 21:41:16 - INFO  - o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.userService.UserServiceApplication for test class com.example.userService.UserServiceApplicationTests
+2025-10-19 21:41:16 - INFO  - c.e.u.UserServiceApplicationTests - Starting UserServiceApplicationTests using Java 21.0.7 with PID 20208 (started by bodun in W:\Aston\Homework5\user-service)
+2025-10-19 21:41:16 - DEBUG - c.e.u.UserServiceApplicationTests - Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-19 21:41:16 - INFO  - c.e.u.UserServiceApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2025-10-19 21:41:16 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-19 21:41:16 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 6 ms. Found 1 JPA repository interface.
+2025-10-19 21:41:17 - INFO  - o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-19 21:41:17 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2025-10-19 21:41:17 - INFO  - com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@707d5e34
+2025-10-19 21:41:17 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2025-10-19 21:41:17 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:41:17 - INFO  - c.e.u.UserServiceApplicationTests - Started UserServiceApplicationTests in 0.556 seconds (process running for 15.32)
+2025-10-19 21:41:17 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:41:17 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-10-19 21:41:17 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-10-19 21:41:17 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 21:41:17 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2025-10-19 21:41:17 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
+2025-10-19 22:02:39 - INFO  - c.e.u.controller.UserControllerTest - Starting UserControllerTest using Java 21.0.7 with PID 6024 (started by bodun in W:\Aston\Homework5\user-service)
+2025-10-19 22:02:39 - DEBUG - c.e.u.controller.UserControllerTest - Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-19 22:02:39 - INFO  - c.e.u.controller.UserControllerTest - No active profile set, falling back to 1 default profile: "default"
+2025-10-19 22:02:40 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-19 22:02:40 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 65 ms. Found 1 JPA repository interface.
+2025-10-19 22:02:42 - INFO  - o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-19 22:02:42 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-10-19 22:02:42 - INFO  - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7682eeb5
+2025-10-19 22:02:42 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-10-19 22:02:44 - DEBUG - org.hibernate.SQL - 
+    set client_min_messages = WARNING
+2025-10-19 22:02:44 - DEBUG - org.hibernate.SQL - 
+    drop table if exists users cascade
+2025-10-19 22:02:44 - DEBUG - org.hibernate.SQL - 
+    create table users (
+        age integer not null,
+        id integer generated by default as identity,
+        created_at timestamp(6) not null,
+        email varchar(255) not null,
+        name varchar(255) not null,
+        primary key (id)
+    )
+2025-10-19 22:02:44 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 22:02:46 - INFO  - o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2025-10-19 22:02:46 - INFO  - o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2025-10-19 22:02:46 - INFO  - o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms
+2025-10-19 22:02:46 - INFO  - c.e.u.controller.UserControllerTest - Started UserControllerTest in 7.485 seconds (process running for 14.864)
+2025-10-19 22:02:46 - DEBUG - org.hibernate.SQL - 
+    insert 
+    into
+        users
+        (age, created_at, email, name) 
+    values
+        (?, ?, ?, ?)
+2025-10-19 22:02:46 - INFO  - c.e.u.controller.UserController - GET all users
+2025-10-19 22:02:46 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 22:02:46 - INFO  - c.e.u.controller.UserController - PUT /api/users/1
+2025-10-19 22:02:46 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 22:02:46 - DEBUG - org.hibernate.SQL - 
+    update
+        users 
+    set
+        age=?,
+        created_at=?,
+        email=?,
+        name=? 
+    where
+        id=?
+2025-10-19 22:02:46 - INFO  - c.e.u.controller.UserController - Get /api/users/1
+2025-10-19 22:02:46 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 22:02:46 - INFO  - c.e.u.controller.UserController - DELETE /api/users/1
+2025-10-19 22:02:46 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 22:02:46 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 22:02:46 - DEBUG - org.hibernate.SQL - 
+    delete 
+    from
+        users 
+    where
+        id=?
+2025-10-19 22:02:46 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 22:02:46 - INFO  - c.e.u.controller.UserController - Get /api/users/1
+2025-10-19 22:02:46 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 22:02:46 - ERROR - c.e.u.controller.UserController - Error getting the user by id /api/users/1
+2025-10-19 22:02:47 - INFO  - c.e.u.controller.UserController - DELETE all users
+2025-10-19 22:02:47 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 22:02:47 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 22:02:47 - DEBUG - org.hibernate.SQL - 
+    delete 
+    from
+        users 
+    where
+        id=?
+2025-10-19 22:02:47 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0
+2025-10-19 22:02:47 - INFO  - c.e.u.controller.UserController - Get /api/users/1
+2025-10-19 22:02:47 - DEBUG - org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2025-10-19 22:02:47 - INFO  - o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.userService.UserServiceApplicationTests]: UserServiceApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-10-19 22:02:47 - INFO  - o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.userService.UserServiceApplication for test class com.example.userService.UserServiceApplicationTests
+2025-10-19 22:02:47 - INFO  - c.e.u.UserServiceApplicationTests - Starting UserServiceApplicationTests using Java 21.0.7 with PID 6024 (started by bodun in W:\Aston\Homework5\user-service)
+2025-10-19 22:02:47 - DEBUG - c.e.u.UserServiceApplicationTests - Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-19 22:02:47 - INFO  - c.e.u.UserServiceApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2025-10-19 22:02:47 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-19 22:02:47 - INFO  - o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 8 ms. Found 1 JPA repository interface.
+2025-10-19 22:02:47 - INFO  - o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-19 22:02:47 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2025-10-19 22:02:47 - INFO  - com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@47c4a642
+2025-10-19 22:02:47 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2025-10-19 22:02:47 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 22:02:47 - INFO  - c.e.u.UserServiceApplicationTests - Started UserServiceApplicationTests in 0.577 seconds (process running for 16.267)
+2025-10-19 22:02:47 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 22:02:47 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-10-19 22:02:47 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-10-19 22:02:47 - INFO  - o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-19 22:02:47 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2025-10-19 22:02:47 - INFO  - com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
